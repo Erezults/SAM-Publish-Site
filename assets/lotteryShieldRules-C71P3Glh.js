@@ -1,0 +1,6 @@
+import{c as i,a$ as s}from"./appMount-BNt6gQhM.js";/**
+ * @license lucide-react v0.462.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const d=i("UserMinus",[["path",{d:"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2",key:"1yyitq"}],["circle",{cx:"9",cy:"7",r:"4",key:"nufk8"}],["line",{x1:"22",x2:"16",y1:"11",y2:"11",key:"1shjgl"}]]);function t(e){return(e??"ranking")!=="non_ranking"}function u(e){return t(e)&&e!=="fcfs"}function f(e){return u(e)}function a(){return s()}function c(e,n){return e==null||n==null?!1:!t(e)&&n.slice(0,10)>=a()}function l(e){return["ranking","extra"].includes(e??"ranking")}function g(e,n){return l(e)?n.used?"used":n.available?"available":null:null}function h(e,n=new Date){const r=e.status??"";return["completed","cancelled","deleted"].includes(r)?!1:e.registrationOverride==="open"?!0:e.registrationOverride==="closed"?!1:r==="registration"?!0:r!=="scheduled"||!e.registrationOpensAt||new Date(e.registrationOpensAt).getTime()>n.getTime()?!1:!e.registrationClosesAt||new Date(e.registrationClosesAt).getTime()>n.getTime()}function k(e){return e.holdsShield?e.enteredWithIt?"consumed":e.fellInDraw&&!e.isVeteran?"renewed":e.appliedAtRegistration?"returned":"untouched":"untouched"}export{d as U,f as a,c as b,l as c,g as d,h as e,u as f,k as l};
